@@ -32,7 +32,7 @@ Python · PyTorch · scikit-learn · LightGBM · OpenCV · Pandas · SQL · Git
 
 ### 🔗 Links
 
-- 📐 [Portfolio (PDF)](https://github.com/subinidus/subinidus/blob/main/%EC%84%9C%EC%88%98%EB%B9%88_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf)
+- 📐 [Portfolio (PDF)](포트폴리오(서수빈).pdf)
 - 💌 [Email](mailto:subin1107@knu.ac.kr)
 
 
